@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "41454676256",
+    "project_id": "fyp-navigation-with-ar",
+    "storage_bucket": "fyp-navigation-with-ar.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:41454676256:android:7efbe50b14e0ef15878f45",
+        "android_client_info": {
+          "package_name": "com.example.fypintiuniversitynavigationwithar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoAGJCeURsy8pituIOzm9u-MGUJ9TUMHE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
